@@ -1,0 +1,27 @@
+{
+  "name": "ショウテストログ｜小テストの記録と累積",
+  "short_name": "ショウテストログ",
+  "description": "小テストを追加（名前・日付・満点・合格点）して、画面のテンキー（またはキーボード）で名簿順に点を入れていきます。数字→Enterで次の人、「欠」で未受験、「◀」で戻る、満点ボタンも。入れた点は名前の横に大きく表示されるので読み上げ確認もしや",
+  "id": "/shoutest-log/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
